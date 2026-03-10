@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>SOLE SPHERE | Our Vision</title>
+</head>
+<body>
+    <div class="bg-animation">
+        <div class="floating-entity" style="left: 5%; top: 10%;">👟</div>
+        <div class="floating-entity" style="right: 5%; top: 30%;">✨</div>
+        <div class="floating-entity" style="left: 15%; top: 60%;">👞</div>
+        <div class="floating-entity" style="right: 15%; top: 80%;">🚀</div>
+    </div>
+
+    <header>
+        <div class="logo"><h1>SOLE<span>SPHERE</span></h1></div>
+        <nav class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="about.html" class="active">About</a>
+            <a href="services.html">Services</a>
+            <a href="contact.html">Contact</a>
+                <a href="shop all models.html"></a>
+                <a href="#" class="cute-shop-btn">
+  SHOP ALL <span class="accent-text">MODELS</span>
+  <div class="sparkle">✨</div>
+</a>
+        </nav>
+    </header>
+
+    <main class="about-container">
+        <section class="about-hero">
+            <div class="hero-text">
+                <h1 class="glitch-text">CRAFTING THE<br><span class="cyan-glow">FUTURE OF MOTION.</span></h1>
+                <p>
+                    Founded in **2026**, Sole Sphere is a laboratory where high-fashion aesthetics collide with robotic engineering. We don't just build footwear; we architect the way humans interact with gravity. 
+                    We are pioneers in creating a symbiotic relationship between advanced biomechanics and digital artistry, defining the next era of personal locomotion.
+                </p>
+                <div class="stats-bar">
+                    <div class="stat"><span>100%</span><br>Carbon Neutral</div>
+                    <div class="stat"><span>99%</span><br>Impact Return</div>
+                    <div class="stat"><span>∞</span><br>Digital Integration</div>
+                </div>
+            </div>
+            
+            <div class="hero-visual">
+                <div class="main-glass-frame">
+                    <img src="logo2.png" alt="SoleSphere Logo" class="main-logo-glow"> 
+                    <div class="pulse-ring"></div>
+                </div>
+        </section>
+        <h1 class="section-heading">OUR CORE PRINCIPLES</h1>
+        <div class="principles-grid">
+         <div class="card">
+    <div class="icon-wrapper">
+        <img src="https://cdn-icons-png.flaticon.com/512/2091/2091584.png" alt="Sustainable" class="card-icon">
+    </div>
+    <h3>SUSTAINABLE SOULS</h3>
+    <p>Our lab-grown leathers and recycled ocean polymers drastically reduce environmental impact.</p>
+</div>
+            <div class="glass-card interactive">
+                <div class="card-icon"><img src="https://img.icons8.com/nolan/64/speed.png" alt="Kinetic"></div>
+                <h3>KINETIC TECH</h3>
+                <p>Patented Sphere-Tech midsoles absorb and return 99% of kinetic energy, propelling you forward with unprecedented efficiency.</p>
+            </div>
+            <div class="glass-card interactive">
+               <div class="card-icon"><img src="https://img.icons8.com/neon/96/virtual-reality.png" alt="Neo-Aesthetic Icon" class="neo-logo"></div>
+                <h3>NEO-AESTHETIC</h3>
+                <p>Designed by a global collective of digital artists, our footwear blurs lines between physical and virtual realities.</p>
+            </div>
+        </div>
+
+        <section class="vision-banner glass-card">
+            <div class="banner-content">
+                <h2>THE 2026 MANIFESTO: MOTION REIMAGINED</h2>
+                <p>We believe that mobility is a fundamental human right. By harnessing AI-driven foot scanning, sustainable bio-printing, and immersive virtual try-ons, we are crafting a future where "perfect fit" is a universal standard, accessible to every individual on the planet. Our commitment extends beyond comfort—it’s about enhancing human potential through intelligent footwear.</p>
+                <button class="cta-mini">ACCESS MANIFESTO</button>
+            </div>
+        </section>
+    </main>
+
+    <script>
+        // Enhanced Parallax
+        document.addEventListener("mousemove", (e) => {
+            const entities = document.querySelectorAll('.floating-entity');
+            const x = (window.innerWidth / 2 - e.pageX) / 25;
+            const y = (window.innerHeight / 2 - e.pageY) / 25;
+            entities.forEach(entity => {
+                entity.style.transform = `translate(${x}px, ${y}px) rotate(${x/2}deg)`;
+            });
+        });
+    </script>
+
+    <footer>
+        <p>&copy; 2026 SOLE SPHERE | REDEFINING YOUR JOURNEY</p>
+    </footer>
+</body>
+</html>

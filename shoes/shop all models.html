@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SOLESphere | Shop All Models</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap');
+        
+        :root {
+            --neon-cyan: #00f2ff;
+            --bg-black: #050505;
+            --card-bg: #111111;
+            --text-gray: #888;
+            --border: #1a1a1a;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Inter', sans-serif; background-color: var(--bg-black); color: #fff; line-height: 1.6; overflow-x: hidden; }
+
+        /* --- NAVIGATION & MEGA MENU --- */
+        header { background: #000; border-bottom: 1px solid var(--border); position: sticky; top: 0; z-index: 1000; }
+        .navbar { display: flex; justify-content: space-between; align-items: center; padding: 0 5%; height: 80px; }
+        .logo { font-size: 24px; font-weight: 800; letter-spacing: 2px; }
+        .logo span { color: var(--neon-cyan); }
+        .nav-links { display: flex; list-style: none; height: 100%; }
+        .nav-item { height: 100%; display: flex; align-items: center; }
+        .nav-item > a { text-decoration: none; color: #fff; font-weight: 600; font-size: 13px; padding: 0 25px; text-transform: uppercase; }
+
+        /* Mega Menu Dropdown (Matches Video Style) */
+        .mega-menu {
+            position: absolute; top: 80px; left: 0; width: 100%; background: #0a0a0a;
+            border-top: 1px solid var(--border); border-bottom: 2px solid var(--neon-cyan);
+            display: none; grid-template-columns: repeat(4, 1fr); padding: 40px 10%;
+            box-shadow: 0 20px 50px rgba(0,0,0,0.8);
+        }
+        .nav-item:hover .mega-menu { display: grid; }
+        .nav-item:hover > a { color: var(--neon-cyan); }
+        .menu-column h4 { font-size: 11px; color: var(--text-gray); margin-bottom: 20px; letter-spacing: 2px; text-transform: uppercase; }
+        .menu-column ul { list-style: none; }
+        .menu-column ul li { margin-bottom: 10px; }
+        .menu-column ul li a { text-decoration: none; color: #fff; font-size: 14px; transition: 0.2s; }
+        .menu-column ul li a:hover { color: var(--neon-cyan); padding-left: 5px; }
+
+        /* --- FEATURE SECTION (SUSTAINABLE SOULS / KINETIC TECH) --- */
+        .features-container { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; padding: 60px 5%; }
+        .feature-card { background: var(--card-bg); padding: 40px; border-radius: 20px; border: 1px solid var(--border); transition: 0.3s; }
+        .feature-card:hover { border-color: var(--neon-cyan); box-shadow: 0 0 20px rgba(0, 242, 255, 0.1); }
+        .feature-card h3 { color: var(--neon-cyan); font-size: 20px; margin-bottom: 15px; text-transform: uppercase; }
+        .feature-card p { font-size: 14px; color: #bbb; }
+
+        /* --- PRODUCT GRID (4-COLUMN VIDEO STYLE) --- */
+        .shop-header { padding: 20px 5%; display: flex; justify-content: space-between; align-items: center; border-top: 1px solid var(--border); background: #080808; }
+        .product-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1px; background: var(--border); }
+        .product-card { background: var(--bg-black); padding: 30px; display: flex; flex-direction: column; transition: 0.4s; position: relative; }
+        .product-card:hover { background: #0a0a0a; z-index: 5; }
+        .product-card img { width: 100%; aspect-ratio: 1/1; object-fit: contain; margin-bottom: 20px; transition: 0.5s; }
+        .product-card:hover img { transform: translateY(-10px) scale(1.05); }
+        .badge { position: absolute; top: 15px; left: 15px; background: var(--neon-cyan); color: #000; padding: 3px 10px; font-size: 10px; font-weight: 800; border-radius: 2px; }
+        .info h3 { font-size: 14px; margin-bottom: 5px; font-weight: 600; }
+        .info .tag { font-size: 11px; color: var(--neon-cyan); font-weight: 700; text-transform: uppercase; margin-bottom: 10px; display: block; }
+        .price-row { display: flex; align-items: center; gap: 10px; margin-bottom: 15px; }
+        .price { font-weight: 700; font-size: 15px; }
+        .old-price { color: #444; text-decoration: line-through; font-size: 12px; }
+        .add-btn { width: 100%; background: #fff; color: #000; border: none; padding: 12px; font-size: 11px; font-weight: 800; cursor: pointer; text-transform: uppercase; }
+        .add-btn:hover { background: var(--neon-cyan); }
+
+        @media (max-width: 1000px) { .product-grid { grid-template-columns: repeat(2, 1fr); } .features-container { grid-template-columns: 1fr; } }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="navbar">
+            <div class="logo">SOLE<span>SPHERE</span></div>
+            <ul class="nav-links">
+                <li class="nav-item">
+                    <a href="#">Men</a>
+                    <div class="mega-menu">
+                        <div class="menu-column">
+                            <h4>Clothing</h4>
+                            <ul><li><a href="#">Tops & T-Shirts</a></li><li><a href="#">Shorts</a></li><li><a href="#">Tights</a></li></ul>
+                        </div>
+                        <div class="menu-column">
+                            <h4>Shoes</h4>
+                            <ul><li><a href="#">Sneakers</a></li><li><a href="#">Sports Shoes</a></li><li><a href="#">Virtual Reality Pack</a></li></ul>
+                        </div>
+                        <div class="menu-column">
+                            <h4>Accessories</h4>
+                            <ul><li><a href="#">Bags</a></li><li><a href="#">Socks</a></li></ul>
+                        </div>
+                        <div class="menu-column">
+                            <h4>Kids & Baby</h4>
+                            <ul><li><a href="#">New Arrivals</a></li><li><a href="#">Mini Neo</a></li></ul>
+                        </div>
+                    </div>
+                </li>
+                <li class="nav-item"><a href="#">Women</a></li>
+                <li class="nav-item"><a href="#">Kids</a></li>
+            </ul>
+            <div class="nav-right"><a href="#" style="color:#fff; text-decoration:none; font-size:12px; font-weight:700;">LOGIN / SIGNUP</a></div>
+        </div>
+    </header>
+
+    <section class="features-container">
+        <div class="feature-card">
+            <h3>Sustainable Souls</h3>
+            <p>Our lab-grown leathers and recycled ocean polymers drastically reduce environmental impact.</p>
+        </div>
+        <div class="feature-card">
+            <h3>Kinetic Tech</h3>
+            <p>Patented Sphere-Tech midsoles absorb and return 99% of kinetic energy, propelling you forward.</p>
+        </div>
+        <div class="feature-card">
+            <h3>Neo-Aesthetic</h3>
+            <p>Designed by digital artists to blur the lines between physical and virtual realities.</p>
+        </div>
+    </section>
+
+    <div class="shop-header">
+        <span class="category-title">MEN SHOES</span>
+        <button class="filter-btn">Filter & Sort</button>
+    </div>
+
+    <main class="product-grid">
+        <div class="product-card">
+            <span class="badge">BESTSELLER</span>
+            <img src="http://googleusercontent.com/image_collection/image_retrieval/9321350237989183564_0" alt="Shoe">
+            <div class="info">
+                <span class="tag">Sports Performance</span>
+                <h3>Kinetic Pro V1</h3>
+                <div class="price-row"><span class="price">₹4,299.00</span><span class="old-price">₹6,500.00</span></div>
+                <button class="add-btn">Add to cart</button>
+            </div>
+        </div>
+
+        <div class="product-card">
+            <span class="badge">NEW</span>
+            <img src="http://googleusercontent.com/image_collection/image_retrieval/9321350237989183564_1" alt="Shoe">
+            <div class="info">
+                <span class="tag">Neo-Aesthetic</span>
+                <h3>Glitch Runner</h3>
+                <div class="price-row"><span class="price">₹3,899.00</span></div>
+                <button class="add-btn">Add to cart</button>
+            </div>
+        </div>
+
+        <div class="product-card">
+            <img src="http://googleusercontent.com/image_collection/image_retrieval/9321350237989183564_6" alt="Shoe">
+            <div class="info">
+                <span class="tag">Kids & Baby</span>
+                <h3>Mini Sphere Pro</h3>
+                <div class="price-row"><span class="price">₹1,149.00</span></div>
+                <button class="add-btn">Add to cart</button>
+            </div>
+        </div>
+
+        <div class="product-card">
+            <span class="badge">VR READY</span>
+            <img src="http://googleusercontent.com/image_collection/image_retrieval/9321350237989183564_3" alt="Shoe">
+            <div class="info">
+                <span class="tag">Virtual Reality Pack</span>
+                <h3>MetaSphere X1</h3>
+                <div class="price-row"><span class="price">₹5,149.00</span></div>
+                <button class="add-btn">Add to cart</button>
+            </div>
+        </div>
+    </main>
+
+</body>
+</html>
